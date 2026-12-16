@@ -1,7 +1,7 @@
 <h1 align="center">Olá! Eu sou Victor Henrique 👋</h1>
 
 <h3 align="center">
- sistema da informação
+estudante de T.I
 </h3>
 
 <p align="center">
